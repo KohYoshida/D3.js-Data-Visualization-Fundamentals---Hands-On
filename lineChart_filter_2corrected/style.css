@@ -1,0 +1,50 @@
+/* 軽量なベーススタイル */
+:root {
+  --axis-color: #000;
+  --axis-font: 10px/1.2 sans-serif;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "Noto Color Emoji", sans-serif;
+  margin: 16px;
+}
+
+h1 {
+  font-weight: 300;
+  font-size: 16px;
+  margin: 12px 0 6px;
+}
+
+.chart {
+  margin-bottom: 16px;
+}
+
+svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 軸 */
+.x-axis path,
+.y-axis path,
+.x-axis line,
+.y-axis line {
+  fill: none;
+  stroke: var(--axis-color);
+  shape-rendering: crispEdges;
+}
+
+.x-axis text,
+.y-axis text {
+  font: var(--axis-font);
+}
+
+/* 線 */
+.path-line {
+  fill: none;
+  stroke: purple;
+  stroke-width: 2;
+}

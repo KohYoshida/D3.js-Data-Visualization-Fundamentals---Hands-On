@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>2013 Sales Dashboard</title>
+
+    <!-- フォントとCSS -->
+    <link href="http://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css">
+    <link href="style.css" rel="stylesheet" type="text/css">
+
+    <!-- D3 v7 を CDN から読み込み -->
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  </head>
+  <body>
+
+    <h1 id="dashTitle">2013 Sales Dashboard</h1>
+
+    <div id="topChart" style="float: left; width: 800px;">
+      <h2 style="margin-left:50px; float:left;">Sales by Month (colored by profit)</h2>
+      <svg id="barChartLegend"></svg>
+      <svg id="barChart"></svg>
+    </div>
+
+    <div id="bottomLeft" style="float:left; width: 350px; margin-left: 50px;"></div>
+
+    <div id="bottomRight" style="float:left; width: 400px;">
+      <h2>Sales by State</h2>
+    </div>
+
+    <!-- メインの D3 コード -->
+    <script src="app.js"></script>
+  </body>
+</html>
